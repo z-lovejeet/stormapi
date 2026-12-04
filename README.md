@@ -31,7 +31,7 @@
 
 StormAPI is an open-source performance testing platform that enables developers to stress-test their HTTP APIs without leaving the browser. It ships **six specialized test engines** — Load, Stress, Spike, Soak, Breakpoint, and Scalability — each designed for a distinct testing scenario. Results are streamed in real time over WebSockets, visualized through interactive charts, and exportable as JSON, CSV, HTML, or PDF reports.
 
-The backend is built on **Spring Boot 3.4 (Java 21)** with Spring Security, JWT authentication, OAuth2 (Google & GitHub), and an in-memory H2 database. The frontend is a **React 19 + TypeScript** SPA built with Vite, featuring a dark-themed glassmorphism UI with Recharts-powered analytics dashboards.
+The backend is built on **Spring Boot 3.4 (Java 21)** with Spring Security, JWT authentication, OAuth2 (Google & GitHub), and an in-memory H2 database. The frontend is a **React 19 + TypeScript** SPA built with Vite, featuring a dark-themed glassmorphism UI with Recharts-powered analytic dashboards.
 
 ---
 
